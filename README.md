@@ -19,3 +19,18 @@ python cl.py lexicon
 ```
 
 This is a research prototype; reduced token usage and improved fidelity are experimental goals, not guaranteed outcomes.
+
+
+## Reading order
+Start with [SPEC.md](SPEC.md), then [CRITICAL_INVARIANTS.md](CRITICAL_INVARIANTS.md) and [AGENTS.md](AGENTS.md). The [experiment protocol](experiment/README.md) and [v2 protocol](experiment/v2/README.md) document evaluation separately from the language specification. Experimental results are not proof of universal compression or reasoning improvements.
+
+## Workflow diagram
+
+```mermaid
+flowchart TD
+  N0["Concept representation"] --> N1
+  N1["CL encoding"] --> N2
+  N2["Parser and validation"] --> N3
+  N3["Gloss or relay"] --> N4
+  N4["Evaluation"]
+```
